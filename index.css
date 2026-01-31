@@ -1,0 +1,25 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f8fafc;
+  --primary: #38bdf8;
+  --border: #334155;
+  --danger: #ef4444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+
+button { cursor: pointer; border: none; transition: 0.2s; }
+button:hover { opacity: 0.8; }
+a { text-decoration: none; color: inherit; }
